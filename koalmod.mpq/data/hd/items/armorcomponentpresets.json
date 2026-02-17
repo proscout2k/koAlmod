@@ -1,0 +1,497 @@
+[
+    {
+        "name": "Quilted Armor",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Leather Armor",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Hard Leather Armor",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Studded Leather",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Ring Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Scale Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Chain Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Breast Plate",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 2,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Splint Mail",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Plate Mail",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 1,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Field Plate",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Gothic Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Full Plate Mail",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Ancient Armor",
+        "components": {
+            "Torso": 2,
+            "Special 2": 0,
+            "Left Arm": 2,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Light Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Ghost Armor",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Serpentskin Armor",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Demonhide Armor",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Trellised Armor",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Linked Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Tigulated Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Mesh Armor",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Cuirass",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 2,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Russet Armor",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Templar Coat",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 1,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Sharktooth Armor",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Embossed Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Chaos Armor",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Ornate Plate",
+        "components": {
+            "Torso": 2,
+            "Special 2": 0,
+            "Left Arm": 2,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Mage Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Dusk Shroud",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Wyrmhide",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Scarab Husk",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Wire Fleece",
+        "components": {
+            "Torso": 0,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Diamond Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Loricated Mail",
+        "components": {
+            "Torso": 1,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Boneweave",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Great Hauberk",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 0,
+            "Special 1": 2,
+            "Legs": 0
+        }
+    },
+    {
+        "name": "Balrog Skin",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 1,
+            "Legs": 1
+        }
+    },
+    {
+        "name": "Hellforge Plate",
+        "components": {
+            "Torso": 2,
+            "Special 2": 1,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 1,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Kraken Shell",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 1,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Lacquered Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Shadow Plate",
+        "components": {
+            "Torso": 2,
+            "Special 2": 2,
+            "Left Arm": 2,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Sacred Armor",
+        "components": {
+            "Torso": 2,
+            "Special 2": 0,
+            "Left Arm": 2,
+            "Right Arm": 1,
+            "Special 1": 2,
+            "Legs": 2
+        }
+    },
+    {
+        "name": "Archon Plate",
+        "components": {
+            "Torso": 1,
+            "Special 2": 2,
+            "Left Arm": 0,
+            "Right Arm": 2,
+            "Special 1": 2,
+            "Legs": 1
+        }
+    }
+]
